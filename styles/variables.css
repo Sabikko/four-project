@@ -1,0 +1,9 @@
+:root {
+  --base-font-weight: 400;
+  --price-font-weight: 500;
+  --button-font-weight: 700;
+  --accent-blue: #489DFF;
+  --main-color-text: #1C1E23;
+  --accent-black: #333333;
+  --footer-color-text: #525F7F;
+}
