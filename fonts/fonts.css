@@ -8,8 +8,7 @@
 
 @font-face {
   font-family: 'Montserrat';
-  src: url('./Montserrat-Regular_3.woff') format('woff'),
-  url('./Montserrat-Regular.woff2') format('woff2');
+  src: url('./Montserrat-Bold.woff') format('woff');
   font-weight: 700;
   font-display: swap;
 }
